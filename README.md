@@ -1,9 +1,9 @@
 
-##  MY LEARNING JOURNEY
+##  My Learning Journey
 
 _Hello! I'm a Class 11 student preparing for JEE 2028._
 
-##  About Me:
+##  About Me
 
 - Interested in technology, programming and AI.
 
@@ -11,7 +11,7 @@ _Hello! I'm a Class 11 student preparing for JEE 2028._
 
 - Exploring how technology can solve real-world problems.
 
-##  What I'm Learning:
+##  What I'm Learning
 
 - Python
 
@@ -22,7 +22,7 @@ _Hello! I'm a Class 11 student preparing for JEE 2028._
 - Git and GitHub
 
 
-##  My Goal:
+##  My Goal
 
 - To learn consistently, build useful projects and document my progress.
 
