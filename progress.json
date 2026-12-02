@@ -1,0 +1,11 @@
+{
+    "Chemistry": {
+        "Some Basic Concepts of Chemistry": true,
+        "Structure of Atom": true,
+        "Classification of Elements": true,
+        "Chemical Bonding": true,
+        "Thermodynamics": true,
+        "Organic Chemistry": true,
+        "Hydrocarbons": true
+    }
+}
